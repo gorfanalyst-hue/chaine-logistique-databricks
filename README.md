@@ -5,9 +5,11 @@ Cours 030522 – Base de données massives avancées (La Cité).
 Pipeline Databricks en architecture médaillon sur la source Hugging Face `mindweave/purchasing-procurement-us`.
 
 ## Contenu
-- `scripts/injection_erreurs.py` : injection reproductible d'erreurs (graine 42) + journal `erreurs_injectees.csv`.
-- `sql/silver.sql` : nettoyage, dédoublonnage, conversion des devises et des dates, quarantaine des anomalies.
-- `sql/gold.sql` : réconciliation commandes/livraisons, niveaux de risque, suivi des ruptures, KPI, qualité des données.
+- `notebooks/00_source_et_erreurs.ipynb` : chargement de la source, Volume, injection reproductible d'erreurs (graine 42) et journal `erreurs_injectees.csv`.
+- `notebooks/01_bronze.ipynb` : couche Bronze.
+- `notebooks/02_silver.ipynb` : nettoyage, dédoublonnage, devises, dates, quarantaine.
+- `notebooks/03_gold.ipynb` : réconciliation commandes/livraisons, niveaux de risque, ruptures, KPI, qualité.
+- `sql/` : copie des requêtes Silver et Gold, testées en local.
 - `presentation/` : diaporama du projet.
 
 ## Architecture
